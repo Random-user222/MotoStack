@@ -19,8 +19,8 @@ public class ModelEntity {
     private String model;
 
     @ManyToOne
-    @JoinColumn(name = "brand_id", nullable = false)
-    private BrandEntity brand;
+    @JoinColumn(name = "motorcycles_brand_id", nullable = false)
+    private BrandEntity motorcyclesBrand;
 
     private Integer year;
     private Double price;

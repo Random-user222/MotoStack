@@ -11,7 +11,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
-@RequestMapping("api/brands")
+@RequestMapping("api/equipment/brands")
 @RequiredArgsConstructor
 public class EquipmentBrandController {
 

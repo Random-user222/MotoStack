@@ -19,11 +19,11 @@ public class EquipmentBrandServiceImpl implements EquipmentBrandService {
     }
 
     public EquipmentBrandResponseDTO createBrand(EquipmentBrandRequestDTO equipmentBrandRequestDTO) {
-        equipmentBrandRepository.findByBrand(equipmentBrandRequestDTO.brand())
+        equipmentBrandRepository.findByEquipmentBrand(equipmentBrandRequestDTO.brand())
                 .ifPresent(brandEntity -> {throw new RuntimeException("Brand already exists");});
 
         EquipmentBrandEntity equipmentBrandEntity = new EquipmentBrandEntity();
-        equipmentBrandEntity.setBrand(equipmentBrandRequestDTO.brand());
+        equipmentBrandEntity.setEquipmentBrand(equipmentBrandRequestDTO.brand());
         return toDTO(equipmentBrandRepository.save(equipmentBrandEntity));
     }
 
@@ -40,7 +40,7 @@ public class EquipmentBrandServiceImpl implements EquipmentBrandService {
 
     public EquipmentBrandResponseDTO updateBrand(Long id, EquipmentBrandUpdateDTO equipmentBrandUpdateDTO) {
         EquipmentBrandEntity equipmentBrandEntity = equipmentBrandRepository.findById(id).orElseThrow(() -> new RuntimeException("Brand Not Found"));
-        equipmentBrandEntity.setBrand(equipmentBrandUpdateDTO.brand());
+        equipmentBrandEntity.setEquipmentBrand(equipmentBrandUpdateDTO.brand());
 
         return toDTO(equipmentBrandRepository.save(equipmentBrandEntity));
     }

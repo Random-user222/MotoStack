@@ -18,7 +18,7 @@ public interface ProductService {
         return new ProductResponseDTO(
                 productEntity.getId(),
                 productEntity.getProductName(),
-                productEntity.getBrand().getBrand(),
+                productEntity.getEquipmentBrand().getEquipmentBrand(),
                 productEntity.getMaterial(),
                 productEntity.getTypeEquipment(),
                 productEntity.getPrice(),

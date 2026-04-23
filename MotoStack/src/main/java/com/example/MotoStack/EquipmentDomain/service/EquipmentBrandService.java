@@ -16,7 +16,7 @@ public interface EquipmentBrandService {
     public default EquipmentBrandResponseDTO toDTO(EquipmentBrandEntity equipmentBrandEntity) {
         return new EquipmentBrandResponseDTO(
                 equipmentBrandEntity.getId(),
-                equipmentBrandEntity.getBrand()
+                equipmentBrandEntity.getEquipmentBrand()
         );
     }
 }

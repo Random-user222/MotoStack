@@ -8,7 +8,7 @@ import lombok.NoArgsConstructor;
 import java.util.List;
 
 @Entity
-@Table (name = "brands")
+@Table (name = "motorcycle_brands")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
@@ -19,8 +19,8 @@ public class BrandEntity {
     private Long id;
 
     @Column
-    private String brand;
+    private String motorcyclesBrand;
 
-    @OneToMany(mappedBy = "brand", cascade = CascadeType.ALL)
+    @OneToMany(mappedBy = "motorcyclesBrand", cascade = CascadeType.ALL)
     private List<ModelEntity> models;
 }

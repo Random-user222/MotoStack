@@ -19,7 +19,7 @@ public interface ModelService {
         return new ModelResponseDTO(
                 modelEntity.getId(),
                 modelEntity.getModel(),
-                modelEntity.getBrand().getBrand(),
+                modelEntity.getMotorcyclesBrand().getMotorcyclesBrand(),
                 modelEntity.getYear(),
                 modelEntity.getPrice(),
                 modelEntity.getHorsePower(),

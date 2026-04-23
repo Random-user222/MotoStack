@@ -19,8 +19,8 @@ public class ProductEntity {
     private String productName;
 
     @ManyToOne
-    @JoinColumn(name = "brand_id", nullable = false)
-    private EquipmentBrandEntity brand;
+    @JoinColumn(name = "equipment_brand_id", nullable = false)
+    private EquipmentBrandEntity equipmentBrand;
 
     private String material;
     private String typeEquipment;

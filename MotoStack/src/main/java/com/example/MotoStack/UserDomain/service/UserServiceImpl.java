@@ -7,18 +7,16 @@ import com.example.MotoStack.UserDomain.entity.UserEntity;
 import com.example.MotoStack.UserDomain.repository.UserRepository;
 import com.example.MotoStack.UserDomain.userExceptions.UserAlreadyExistException;
 import com.example.MotoStack.UserDomain.userExceptions.UserNotFoundException;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
 
 @Service
+@RequiredArgsConstructor
 public class UserServiceImpl implements UserService {
 
     private final UserRepository userRepository;
-
-    public UserServiceImpl(UserRepository userRepository) {
-        this.userRepository = userRepository;
-    }
 
     public UserResponseDTO createUser(UserRequestDTO userRequestDTO) {
         userRepository.findByEmail(userRequestDTO.email())

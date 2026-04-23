@@ -6,5 +6,5 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.Optional;
 
 public interface EquipmentBrandRepository extends JpaRepository<EquipmentBrandEntity, Long> {
-    Optional<EquipmentBrandEntity> findByBrand(String brand);
+    Optional<EquipmentBrandEntity> findByEquipmentBrand(String equipmentBrand);
 }

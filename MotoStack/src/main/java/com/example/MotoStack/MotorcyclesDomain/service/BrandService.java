@@ -8,16 +8,17 @@ import com.example.MotoStack.MotorcyclesDomain.entity.BrandEntity;
 import java.util.List;
 
 public interface BrandService {
-    BrandResponseDTO createBrand(BrandRequestDTO brandRequestDTO);
-    BrandResponseDTO getBrandById(Long id);
-    List<BrandResponseDTO> getAllBrands();
-    BrandResponseDTO updateBrand(Long id, BrandUpdateDTO brandUpdateDTO);
+   public BrandResponseDTO createBrand(BrandRequestDTO brandRequestDTO);
+    public BrandResponseDTO getBrandById(Long id);
+    public BrandResponseDTO getBrandByName(String brandName);
+    public List<BrandResponseDTO> getAllBrands();
+    public BrandResponseDTO updateBrand(Long id, BrandUpdateDTO brandUpdateDTO);
     void deleteBrandById(Long id);
 
     public default BrandResponseDTO toDTO(BrandEntity brandEntity) {
         return new BrandResponseDTO(
                 brandEntity.getId(),
-                brandEntity.getBrand()
+                brandEntity.getMotorcyclesBrand()
         );
     }
 }

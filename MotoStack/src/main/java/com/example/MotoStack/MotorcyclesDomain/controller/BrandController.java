@@ -27,6 +27,11 @@ public class BrandController {
         return brandService.getBrandById(id);
     }
 
+    @GetMapping("/{brandName}")
+    public BrandResponseDTO getBrandByName(@PathVariable String brandName){
+        return brandService.getBrandByName(brandName);
+    }
+
     @GetMapping
     public List<BrandResponseDTO> getAllBrands(){
         return brandService.getAllBrands();

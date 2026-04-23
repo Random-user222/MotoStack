@@ -8,11 +8,11 @@ import com.example.MotoStack.UserDomain.entity.UserEntity;
 import java.util.List;
 
 public interface UserService {
-    UserResponseDTO createUser(UserRequestDTO userRequestDTO);
-    UserResponseDTO getUserById(Long id);
-    List<UserResponseDTO> getAllUsers();
-    UserResponseDTO updateUser(Long id, UserUpdateDTO userUpdateDTO);
-    void deleteUser(Long id);
+    public UserResponseDTO createUser(UserRequestDTO userRequestDTO);
+    public UserResponseDTO getUserById(Long id);
+    public List<UserResponseDTO> getAllUsers();
+    public UserResponseDTO updateUser(Long id, UserUpdateDTO userUpdateDTO);
+    public void deleteUser(Long id);
 
     public default UserResponseDTO toDTO(UserEntity userEntity) {
         return new UserResponseDTO(
